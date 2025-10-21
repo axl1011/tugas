@@ -1,0 +1,89 @@
+/* 🌟 REGISTER PAGE - ROYAL GOLD GLASS STYLE */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0b0c10, #1f2833);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.register-container {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 15px;
+  padding: 40px 50px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  width: 340px;
+}
+
+h1 {
+  color: #ff0000;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #f1f1f1;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 1em;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus {
+  background: rgba(255, 215, 0, 0.15);
+  box-shadow: 0 0 8px #ff0000;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #ff0000, #f56d6d);
+  color: #000;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #ff0000, #d46565);
+  transform: scale(1.03);
+}
+
+/* Link ke login */
+.login-link {
+  margin-top: 15px;
+  font-size: 0.9em;
+  color: #ccc;
+}
+
+.login-link a {
+  color: #ff0000; 
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
